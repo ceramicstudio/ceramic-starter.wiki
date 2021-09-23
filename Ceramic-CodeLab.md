@@ -278,7 +278,7 @@ const handleLogin = async () => {
 
 Now if you open our app in browser, and go through the sign in process, that involves MetaMask or WalletConnect, you should see this:
 
-![Screenshot 2021-09-17 at 16.04.22.png](UseCeramic%20CodeLab%207c62317449f74268b2e656dd8cdd53e7/Screenshot_2021-09-17_at_16.04.22.png)
+![Signed In](./images/codelab/signed-in.png)
 
 It is worth noting, that working with Ethereum wallet for the most generic case of MetaMask and WalletConnect is abstracted in single line of code `const authProvider = await ceramic.connect();`. If you wish, you could replace that with your own instantiation of `AuthProvider` for any of the [supported blockchains](https://github.com/ceramicnetwork/js-ceramic/tree/develop/packages/blockchain-utils-linking/src).
 
@@ -333,7 +333,7 @@ You then add the component to the page to display the user's name:
 
 When she signs in, the page changes. Now we can see the name:
 
-![Screenshot 2021-09-17 at 16.14.51.png](UseCeramic%20CodeLab%207c62317449f74268b2e656dd8cdd53e7/Screenshot_2021-09-17_at_16.14.51.png)
+![IDX Name](./images/codelab/idx-name.png)
 
 ## That's it!
 
