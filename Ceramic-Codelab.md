@@ -1,4 +1,4 @@
-## Before you Begin
+# Before you Begin
 
 **What Is Ceramic?**
 
@@ -25,7 +25,7 @@ Have the following programs installed:
 - Your favourite package manager (npm, yarn, pnpm)
 - MacOS, Windows (including WSL) and Linux are supported.
 
-## Starting with React & NextJS
+# Starting with React & NextJS
 
 [Next.js](https://nextjs.org) is a popular framework that features Server Side Rendering, thankfully this means that starting with Next is as easy as:
 
@@ -333,6 +333,6 @@ When she signs in, the page changes. Now we can see the name:
 
 ![IDX Name](./images/codelab/idx-name.png)
 
-## That's it!
+# That's it!
 
 Congratulations on building your first Next app using Ceramic and IDX! If you want to view the source code it's available here: [https://github.com/ceramicstudio/ceramic-starter](https://github.com/ceramicstudio/ceramic-starter). If you build anything cool we'd love to hear about it, join the conversation at https://chat.ceramic.network
