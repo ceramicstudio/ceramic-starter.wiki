@@ -1,5 +1,3 @@
-# UseCeramic CodeLab
-
 ## Before you Begin
 
 **What Is Ceramic?**
