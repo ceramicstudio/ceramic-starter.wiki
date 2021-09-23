@@ -37,7 +37,7 @@ For our examples we'll be using typescript, if you want to follow exactly use th
 
 Then go to the created folder, run `npm run dev`, and direct your browser to `http://localhost:3000`. This would open a vanilla Next.js application page.
 
-
+![Next.js Screenshot](./images/codelab/next-screenshot.png)
 
 # Adding Ceramic
 
@@ -49,7 +49,7 @@ That's all you need!
 
 Next open up the `pages/_app.tsx` you should see something like:
 
-```jsx
+```typescript jsx
 import '../styles/globals.css'
 import type { AppProps } from 'next/app'
 
@@ -61,16 +61,16 @@ export default MyApp
 
 Now let's add some Ceramic to it.
 
-```jsx
+```typescript jsx
 import '../styles/globals.css'
 import type { AppProps } from 'next/app'
 import { CeramicProvider, Networks } from 'use-ceramic'
 
 function MyApp({Component, pageProps}: {
-	return (
-		<CeramicProvider network={Networks.TESTNET_CLAY}>
-      <Component {...pageProps} />
-    </CeramicProvider>
+  return (
+      <CeramicProvider network={Networks.TESTNET_CLAY}>
+            <Component {...pageProps} />
+      </CeramicProvider>
 	)
 }
 
