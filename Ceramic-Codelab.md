@@ -80,12 +80,11 @@ So what we're doing is creating a Ceramic instance and telling it that you want 
 Next, let's make a login page. Open up your `pages/index.tsx` it should look something like:
 
 ```jsx
-import type { NextPage } from 'next'
 import Head from 'next/head'
 import Image from 'next/image'
 import styles from '../styles/Home.module.css'
 
-const Home: NextPage = () => {
+export default function Home() {
   return (
     <div className={styles.container}>
       <Head>
@@ -150,8 +149,6 @@ const Home: NextPage = () => {
     </div>
   )
 }
-
-export default Home
 ```
 
 A bit much, let's update it to look like:
